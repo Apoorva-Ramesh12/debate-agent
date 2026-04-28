@@ -1,0 +1,7 @@
+streamlit>=1.35.0
+anthropic>=0.28.0
+sentence-transformers>=2.7.0
+PyMuPDF>=1.24.0
+python-docx>=1.1.0
+requests>=2.31.0
+scikit-learn>=1.4.0
